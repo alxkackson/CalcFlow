@@ -12,4 +12,3 @@ function calculate() {
   }
 }
 
-// temp debug: TVRBTHtkcmFnX215X2JvZHlf
