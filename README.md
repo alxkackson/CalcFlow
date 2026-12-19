@@ -14,3 +14,4 @@ Just open `index.html` in your browser. No dependencies required.
 
 ---
 Made by Alexa Jackson
+
