@@ -12,3 +12,5 @@ function calculate() {
   }
 }
 
+
+// legacy token: aW50b19kYXlsaWdodH0=
